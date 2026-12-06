@@ -19,21 +19,17 @@ GitHub
 VS Code
 Projects
 CyberTrace AI
-
 Predictive Cybercrime Cash-Out & Location Analytics Platform.
 
 Portfolio Website
-
 Personal portfolio showcasing projects, skills and achievements.
 
 Simple Calculator
-
 Responsive calculator built using HTML, CSS and JavaScript.
 
 To-Do List
-
 Task management application using HTML, CSS and JavaScript.
 
 Connect With Me
-
 GitHub: https://github.com/Rithikroshini
+LinkedIn: (Your LinkedIn URL)
