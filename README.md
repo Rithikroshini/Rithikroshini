@@ -1,16 +1,39 @@
-## Hi there 👋
+Hi, I'm Rithikroshini 👋
+About Me
+Pre-final Year B.Tech Information Technology Student
+VSB College of Engineering Technical Campus, Coimbatore
+Passionate about Full Stack Development
+Currently Learning Java, JavaScript and Web Development
+Open to Internship Opportunities
+Skills
+Programming Languages
+Java
+Python
+Web Technologies
+HTML
+CSS
+JavaScript
+Tools
+Git
+GitHub
+VS Code
+Projects
+CyberTrace AI
 
-<!--
-**Rithikroshini/Rithikroshini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Predictive Cybercrime Cash-Out & Location Analytics Platform.
 
-Here are some ideas to get you started:
+Portfolio Website
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Personal portfolio showcasing projects, skills and achievements.
+
+Simple Calculator
+
+Responsive calculator built using HTML, CSS and JavaScript.
+
+To-Do List
+
+Task management application using HTML, CSS and JavaScript.
+
+Connect With Me
+
+GitHub: https://github.com/Rithikroshini
