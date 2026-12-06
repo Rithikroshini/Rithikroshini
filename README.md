@@ -32,4 +32,4 @@ Task management application using HTML, CSS and JavaScript.
 
 Connect With Me
 GitHub: https://github.com/Rithikroshini
-LinkedIn: (Your LinkedIn URL)
+LinkedIn: https://www.linkedin.com/in/rithikroshini-k/
